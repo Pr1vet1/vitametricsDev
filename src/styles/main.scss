@@ -1,0 +1,8 @@
+@use './css-variables' as *;
+@use './importer' as *;
+
+@forward './pages/home.scss';
+@forward './pages/notes.scss';
+@forward './pages/onboarding.scss';
+@forward './pages/profile.scss';
+@forward './pages/sections.scss';

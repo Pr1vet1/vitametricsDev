@@ -1,0 +1,137 @@
+@use "../abstracts/mixins" as *;
+
+.header {
+  @include position(fixed, $top: 0, $right: 0, $left: 0, $z-index: 500);
+  padding: 20px 0;
+  background: var(--gray-primary);
+  box-shadow: var(--shadow-md);
+
+  &__inner {
+    @include d-flex(row, space-between, center);
+
+    &-menu {
+      position: relative;
+    }
+  }
+
+  &__nav,
+  &__nav-btn {
+    @include d-flex(row, normal, center);
+    gap: 20px;
+  }
+
+  &__nav-btn {
+    cursor: pointer;
+  }
+}
+
+.user__photo {
+  @include size(50px, 50px);
+  border-radius: 50%;
+  background: var(--primary-color);
+}
+
+.header__dropdown {
+  @include position(absolute, $top: 0, $right: 0);
+  width: 330px;
+  padding: 20px 20px 30px;
+  border-radius: 10px;
+  opacity: 0;
+  visibility: hidden;
+  background: var(--gray-secondary);
+  transform: translateY(-10px);
+  transition: var(--transition-fast);
+
+  &.active {
+    z-index: 910;
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+
+  &-top {
+    @include d-flex(row, flex-end, normal);
+    padding-bottom: 20px;
+    margin-bottom: 30px;
+    border-bottom: 2px solid var(--transparent-10);
+  }
+
+  &-page {
+    margin-bottom: 30px;
+  }
+
+  &-theme {
+    padding: 30px 0;
+    border-top: 2px solid var(--transparent-10);
+    border-bottom: 2px solid var(--transparent-10);
+    margin-bottom: 30px;
+  }
+}
+.menu__item-nav {
+  @include d-flex(row, normal, center);
+  gap: 20px;
+
+  &.exit {
+    color: var(--secondary-color);
+  }
+}
+
+.dropdown__theme {
+  @include position(absolute, $bottom: -40px, $left: -80px);
+  padding: 20px 20px 40px;
+  border-radius: 10px;
+  box-shadow: var(--shadow-sm);
+  opacity: 0;
+  visibility: hidden;
+  background: var(--gray-secondary);
+  transform: translateY(-10px);
+  transition: var(--transition-fast);
+
+  &.active {
+    z-index: 910;
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+
+  &-item {
+    @include d-flex(row, normal, center);
+    gap: 20px;
+
+    &:first-child {
+      margin-bottom: 30px;
+    }
+  }
+
+  &-choice {
+    margin-left: 10px;
+  }
+}
+
+.menu__icon {
+  @include size(25px, 25px);
+  color: var(--accent-color);
+}
+
+.header--onboarding {
+  background: transparent;
+  transition: var(--transition-fast);
+  box-shadow: none;
+
+  &.header--fixed {
+    background: var(--gray-primary);
+    box-shadow: var(--shadow-md);
+  }
+
+  &:not(.header--fixed) {
+    .button--border-white {
+      border-color: var(--accent-color);
+      color: var(--accent-color);
+
+      &:hover {
+        border-color: var(--primary-color);
+        color: var(--primary-color);
+      }
+    }
+  }
+}

@@ -1,0 +1,56 @@
+@use "../abstracts/mixins" as *;
+
+.training {
+  @include position(fixed, $top: 50%, $right: 0, $left: 0, $z-index: 900);
+  @include m-width(585px);
+  @include d-flex(column, space-between, normal);
+  min-height: 720px;
+  transform: translateY(-50%);
+  border-radius: 20px;
+  padding: 30px 30px 60px;
+  border: 1px solid var(--transparent-05);
+  background: var(--gray-secondary);
+  box-shadow: var(--shadow-md);
+
+  &__top {
+    @include d-flex(column, normal, center);
+
+    &-title--green {
+      color: var(--primary-color);
+    }
+
+    &-btn {
+      align-self: flex-end;
+    }
+  }
+
+  &__bottom {
+    &-title {
+      margin-bottom: 20px;
+      text-align: center;
+      font-weight: var(--font-weight-bold);
+    }
+    &-text {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    &-nav {
+      @include d-flex(row, space-between, center);
+    }
+
+    &-dots {
+      display: flex;
+      gap: 10px;
+    }
+    &-dot {
+      @include size(10px, 10px);
+      border-radius: 50%;
+      background: var(--transparent-05);
+
+      &.active {
+        background: var(--accent-color);
+      }
+    }
+  }
+}

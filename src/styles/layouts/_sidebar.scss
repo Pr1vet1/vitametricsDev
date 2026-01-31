@@ -1,0 +1,27 @@
+@use "../abstracts/mixins" as *;
+
+.main__grid {
+  padding-top: 90px;
+  display: grid;
+  grid-template-columns: 1fr 4.4fr 1fr;
+}
+
+.sidebar {
+  padding-top: 20px;
+  background: var(--gray-primary);
+
+  &-top {
+    border-bottom: 2px solid var(--transparent-10);
+    padding-bottom: 15px;
+  }
+
+  &__top-button {
+    font-weight: var(--font-weight-bold);
+    font-size: var(--text-size-md);
+  }
+
+  &__list {
+    @include d-flex(column, normal, normal);
+    gap: 15px;
+  }
+}

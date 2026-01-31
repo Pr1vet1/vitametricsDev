@@ -1,0 +1,9 @@
+@use "../abstracts/mixins" as *;
+
+
+
+.main__notif{
+	&p{
+		color: var(--transparent-10);
+	}
+}

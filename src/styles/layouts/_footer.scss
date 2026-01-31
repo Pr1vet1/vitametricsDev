@@ -1,0 +1,65 @@
+@use "../abstracts/mixins" as *;
+
+.footer {
+  padding: 80px 0 120px;
+  background: var(--gray-secondary);
+
+  &__list {
+    @include d-flex(row, space-between, flex-start);
+
+    &-item {
+      display: flex;
+    }
+
+    &-links,
+    &-contacts {
+      @include d-flex(column, normal, normal);
+      text-align: end;
+    }
+
+    &-links {
+      margin-right: 80px;
+    }
+  }
+
+  &__link,
+  &__contacts {
+    margin-bottom: 20px;
+	
+    &:last-child {
+      margin-bottom: 0;
+    }
+  }
+  &__link {
+    transition: var(--transition-base);
+
+    &:hover {
+      color: var(--primary-color);
+    }
+  }
+}
+
+.item-logo {
+  @include d-flex(column, normal, flex-start);
+  align-self: self-end;
+}
+
+.socials {
+  @include d-flex(row, flex-end, normal);
+
+  &__link {
+    &:first-child {
+      margin-right: 20px;
+    }
+
+    &-svg {
+      @include size(50px, 50px);
+      color: var(--accent-color);
+      transition: var(--transition-base);
+
+      &:hover {
+        color: var(--primary-color);
+      }
+    }
+  }
+}

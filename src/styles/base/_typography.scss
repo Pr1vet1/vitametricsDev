@@ -1,0 +1,143 @@
+html {
+  font-size: var(--font-size-base);
+}
+
+body {
+  font-family: "Montserrat";
+  font-weight: var(--font-weight-medium);
+  font-size: 1rem;
+  line-height: 1.2;
+  color: var(--accent-color);
+}
+
+h1,
+.h1 {
+  font-size: var(--text-size-xxl);
+  font-weight: var(--font-weight-bold);
+  line-height: 1.2;
+  letter-spacing: -0.5px;
+  text-transform: uppercase;
+}
+
+h2,
+.h2 {
+  font-size: var(--text-size-xl);
+  font-weight: var(--font-weight-bold);
+  line-height: 1.2;
+  letter-spacing: -0.25px;
+  text-transform: uppercase;
+}
+
+h3,
+.h3 {
+  font-size: var(--text-size-lg);
+  line-height: 1.2;
+  letter-spacing: -0.25px;
+}
+
+h4,
+.h4 {
+  font-size: var(--text-size-md);
+  line-height: 1.2;
+}
+
+p,
+li,
+.text-body {
+  font-size: var(--text-size-base);
+  font-weight: var(--font-weight-medium);
+  line-height: 1.2;
+}
+
+.text-small,
+small,
+.text-sm {
+  font-size: var(--text-size-sm);
+  font-weight: var(--font-weight-medium);
+  line-height: 1.2;
+}
+
+a,
+.link {
+  font-size: inherit;
+  font-weight: var(--font-weight-medium);
+  text-decoration: none;
+  line-height: 1.2;
+}
+
+button,
+.btn,
+input[type="button"],
+input[type="submit"] {
+  font-family: "Montserrat";
+  font-size: var(--text-size-base);
+  font-weight: var(--font-weight-bold);
+  letter-spacing: 0.3px;
+  line-height: 1.2;
+
+  &.btn-large {
+    font-size: var(--text-size-md);
+  }
+}
+
+input,
+textarea,
+select {
+  font-family: "Montserrat";
+  font-size: var(--text-size-base);
+  font-weight: var(--font-weight-medium);
+  line-height: 1.2;
+
+  &::placeholder {
+    font-weight: var(--font-weight-medium);
+    color: var(--bg-color);
+    opacity: 0.7;
+    line-height: 1.2;
+  }
+}
+
+.fs-sm {
+  font-size: var(--text-size-sm) !important;
+}
+.fs-base {
+  font-size: var(--text-size-base) !important;
+}
+.fs-md {
+  font-size: var(--text-size-md) !important;
+}
+.fs-lg {
+  font-size: var(--text-size-lg) !important;
+}
+.fs-xl {
+  font-size: var(--text-size-xl) !important;
+}
+.fs-xxl {
+  font-size: var(--text-size-xxl) !important;
+}
+
+.fw-medium {
+  font-weight: var(--font-weight-medium) !important;
+}
+.fw-bold {
+  font-weight: var(--font-weight-bold) !important;
+}
+
+.text-left {
+  text-align: left !important;
+}
+.text-center {
+  text-align: center !important;
+}
+.text-right {
+  text-align: right !important;
+}
+
+.text-uppercase {
+  text-transform: uppercase !important;
+}
+.text-lowercase {
+  text-transform: lowercase !important;
+}
+.text-capitalize {
+  text-transform: capitalize !important;
+}

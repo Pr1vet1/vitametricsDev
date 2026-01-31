@@ -1,0 +1,36 @@
+.recharts-wrapper,
+.recharts-surface,
+.recharts-pie,
+.recharts-sector,
+.recharts-pie-sector {
+  outline: none !important;
+  border: none !important;
+  
+  &:focus,
+  &:active,
+  &:hover {
+    outline: none !important;
+    border: none !important;
+  }
+}
+
+
+.recharts-wrapper:focus,
+.recharts-surface:focus {
+  outline: none;
+}
+
+
+.recharts-sector:active {
+  stroke-width: 0 !important;
+}
+
+.recharts-pie-sector {
+  transition: none !important;
+}
+
+.mini-charts__container{
+	display: flex;
+	align-items: center;
+	justify-content: space-evenly;
+}

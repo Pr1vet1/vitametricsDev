@@ -1,0 +1,105 @@
+@use "../abstracts/mixins" as *;
+
+.button {
+  padding: 15px 30px;
+  border-radius: 10px;
+  color: var(--black-color);
+  background: var(--primary-color);
+  transition: var(--transition-base);
+  &:hover {
+    background: #7fbb4b;
+  }
+}
+.button--border-white {
+  border: 2px solid var(--accent-color);
+  color: var(--accent-color);
+  background: transparent;
+
+  &:hover {
+	color: var(--primary-color);
+	background: transparent;
+    border-color: var(--primary-color);
+  }
+}
+.button--border-red {
+  border: 2px solid var(--secondary-color);
+  color: var(--secondary-color);
+  background: transparent;
+
+  &:hover {
+	color: var(--white-color);
+	background: var(--secondary-color);
+  }
+}
+.button-white {
+  width: 100%;
+  padding: 23px 30px;
+  background: var(--accent-color);
+  transition: var(--transition-base);
+  color: var(--bg-color);
+  &:hover {
+    background: var(--primary-color);
+    color: var(--black-color);
+  }
+}
+.button--with-arrow {
+  @include d-flex(row, normal, center);
+	gap: 20px;
+}
+
+.panel__button {
+  @include d-flex(row, space-between, center);
+  width: 220px;
+  padding: 15px 20px;
+  border-radius: 10px;
+  font-weight: var(--font-weight-medium);
+  text-align: left;
+  transition: var(--transition-fast);
+
+  &--add {
+    @include size(18px, 18px);
+    color: var(--accent-color);
+  }
+
+  &:hover,
+  &.active:hover {
+    background: var(--transparent-10);
+  }
+
+  &.active {
+    background: var(--gray-secondary);
+  }
+}
+
+.switch-btn {
+  position: relative;
+  @include size(50px, 24px);
+  border-radius: 40px;
+  border: 2px solid var(--accent-color);
+  background: var(--gray-primary);
+
+  &::after {
+    content: "";
+    @include position(absolute, $top: 50%, $left: -1px);
+    @include size(24px, 24px);
+    display: block;
+    border-radius: 50%;
+    background: var(--accent-color);
+    transform: translateY(-50%);
+    transition: var(--transition-fast);
+  }
+
+  &.active {
+    border-color: var(--primary-color);
+    &::after {
+      left: 24px;
+      background: var(--primary-color);
+    }
+  }
+}
+
+.close-btn{
+	width: 22px;
+	height: 22px;
+	color: var(--accent-color);
+}

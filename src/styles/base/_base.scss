@@ -1,0 +1,80 @@
+@use "../abstracts/mixins" as *;
+
+body {
+  font-family: "Montserrat";
+  font-size: 1rem;
+  color: var(--accent-color);
+  background-color: var(--bg-color);
+  overflow-x: hidden;
+}
+
+.container {
+  @include m-width(1840px);
+  padding: 0 40px;
+}
+main {
+  min-height: 100vh;
+}
+
+.overlay {
+  @include position( fixed, $top: 0, $right: 0, $bottom: 0, $left: 0, $z-index: 600);
+  background-color: #0000004d;
+  backdrop-filter: blur(2px);
+}
+::-webkit-scrollbar {
+  width: 10px;
+  background-color: var(--gray-secondary);
+}
+::-webkit-scrollbar-thumb {
+  background-color: var(--transparent-05);
+  border-radius: 3px;
+}
+.color--green{color: var(--primary-color);}
+.text-center { text-align: center;}
+.text-right { text-align: right;}
+.text-left { text-align: left;}
+
+.d-flex { display: flex;}
+.d-grid { display: grid;}
+.d-none { display: none;}
+
+.flex-column { flex-direction: column;}
+.flex-wrap { flex-wrap: wrap;}
+
+.justify-center { justify-content: center;}
+.justify-between { justify-content: space-between;}
+.justify-end { justify-content: flex-end;}
+
+.align-center { align-items: center;}
+.align-start { align-items: flex-start;}
+.align-end { align-items: flex-end;}
+
+body.no-scroll { overflow: hidden;}
+
+.mb-15 { margin-bottom: 15px;}
+.mb-20 { margin-bottom: 20px;}
+.mb-30 { margin-bottom: 30px;}
+.mb-40 { margin-bottom: 40px;}
+.mb-50 { margin-bottom: 50px;}
+.mb-60 { margin-bottom: 60px;}
+.mb-80 { margin-bottom: 80px;}
+
+.mt-15 { margin-top: 15px;}
+.mt-20 { margin-top: 20px;}
+.mt-30 { margin-top: 30px;}
+.mt-40 { margin-top: 40px;}
+.mt-50 { margin-top: 50px;}
+.mt-60 { margin-top: 60px;}
+.mt-80 { margin-top: 80px;}
+
+.pb-15 { padding-bottom: 15px;}
+.pb-40 { padding-bottom: 40px;}
+.pb-50 { padding-bottom: 50px;}
+.pb-80 { padding-bottom: 80px;}
+.pb-160 { padding-bottom: 160px;}
+
+.pt-15 { padding-top: 15px;}
+.pt-40 { padding-top: 40px;}
+.pt-50 { padding-top: 50px;}
+.pt-80 { padding-top: 80px;}
+.pt-160 { padding-top: 160px;}

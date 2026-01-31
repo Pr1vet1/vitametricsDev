@@ -1,0 +1,24 @@
+@use "../abstracts/mixins" as *;
+
+.reminder__modal {
+  @include position(fixed, $right: 50px, $bottom: 50px, $z-index: 500);
+  @include d-flex(column, normal, center);
+  border-radius: 20px;
+  padding: 40px 40px 50px;
+  background: var(--gray-secondary);
+  border: 1px solid var(--transparent-20);
+  box-shadow: var(--shadow-md);
+
+  &-content {
+    width: 100%;
+  }
+
+  &-title {
+    font-weight: var(--font-weight-bold);
+  }
+
+  &-actions {
+    @include d-flex(row, space-between, center);
+    gap: 20px;
+  }
+}

@@ -1,0 +1,63 @@
+@use "../abstracts/mixins" as *;
+
+.note__page-top{
+	background: var(--gray-primary);
+	padding: 22px 0;
+}
+
+.main__grid--note {
+    padding-top: 90px;
+    display: grid;
+    grid-template-columns: 1fr 5.4fr;
+}
+.note__page-content{
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	position: relative;
+}
+.note__page-name{
+	background: transparent;
+	font-size: var(--text-size-md);
+	font-weight: var(--font-weight-bold);
+	padding: 10px 20px;
+	width: 70%;
+	&:focus{
+		background: var(--transparent-10);
+	}
+}
+.note__page-menu{
+	display: flex;
+	flex-direction: column;
+	gap: 5px;
+	& span{
+		width: 8px;
+		height: 8px;
+		display: block;
+		background: var(--accent-color);
+		border-radius: 50%;
+	}
+}
+.note__menu{
+	position: absolute;
+	top: 60px;
+	right: 0;
+	background: var(--gray-secondary);
+	padding: 20px 50px;
+	border-radius: 10px;
+	box-shadow: var( --shadow-sm);
+	display: flex;
+	flex-direction: column;
+	align-items: flex-end;
+	&-delete{
+		color: var(--secondary-color);
+	}
+}
+
+.note-editor__content{
+	width: 100%;
+
+	::placeholder{
+		color: var(--transparent-10);
+	}
+}

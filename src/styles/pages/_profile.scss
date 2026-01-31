@@ -1,0 +1,77 @@
+@use "../abstracts/mixins" as *;
+
+.profile-wrapper {
+  .profile__data-content {
+    @include d-flex(row, space-between, normal);
+  }
+
+  .profile__title {
+    font-weight: var(--font-weight-bold);
+  }
+
+  .input__data {
+    width: 50%;
+  }
+  .input__content {
+    @include d-flex(column, normal, normal);
+    margin-bottom: 30px;
+
+    &:last-child {
+      margin-bottom: 0;
+    }
+  }
+
+  .profile__photo {
+    @include d-flex(column, normal, center);
+
+    &-title {
+      margin-bottom: 30px;
+    }
+
+    &-container {
+      cursor: pointer;
+      @include size(255px, 255px);
+      @include d-flex(row, center, center);
+      border: 1px solid var(--transparent-20);
+      border-radius: 50%;
+      background-color: var(--primary-color);
+      position: relative;
+
+      &:hover {
+        .profile__photo-overlay {
+          top: 0;
+          visibility: visible;
+          opacity: 1;
+        }
+      }
+    }
+    &-overlay {
+      background-color: #00000066;
+      position: absolute;
+      @include position(absolute, $top: 100px, $right: 0, $bottom: 0, $left: 0);
+      @include d-flex(row, center, center);
+      border-radius: 50%;
+      visibility: hidden;
+      opacity: 0;
+      transition: var(--transition-fast);
+    }
+  }
+
+  .general {
+    &__theme,
+    &__simplified {
+      @include d-flex(row, space-between, normal);
+      max-width: 390px;
+    }
+  }
+  .data__button {
+    margin-bottom: 30px;
+  }
+
+  .switch-content {
+    gap: 40px;
+  }
+  .profile__title--red {
+    color: var(--secondary-color);
+  }
+}

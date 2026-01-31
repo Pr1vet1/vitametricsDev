@@ -1,0 +1,24 @@
+@use "../abstracts/mixins" as *;
+
+.confirmation__modal {
+  @include position(fixed, $top: 50%, $right: 0, $left: 0, $z-index: 910);
+  @include m-width(750px);
+  transform: translateY(-50%);
+  border-radius: 20px;
+  padding: 40px 40px 50px;
+  background: var(--gray-secondary);
+  border: 1px solid var(--transparent-20);
+  box-shadow: var(--shadow-md);
+
+	/* &-content{
+
+	} */
+  &-actions{
+	display: flex;
+	gap: 40px;
+	justify-self: end;
+  }
+}
+.confirmation__overlay{
+	z-index: 909;
+}

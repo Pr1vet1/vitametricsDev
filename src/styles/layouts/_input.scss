@@ -1,0 +1,20 @@
+@use "../abstracts/mixins" as *;
+
+label {
+  margin-bottom: 10px;
+}
+
+input {
+  background: var(--transparent-10);
+  border: 1px solid transparent;
+  border-radius: 10px;
+  padding: 18px 20px;
+  
+  &::placeholder {
+    color: var(--accent-color);
+  }
+
+  &:focus {
+    border: 1px solid var(--accent-color);
+  }
+}

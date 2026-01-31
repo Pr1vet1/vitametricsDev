@@ -1,0 +1,50 @@
+@use "../abstracts/mixins" as *;
+
+.modal {
+  @include position(fixed, $top: 50%, $right: 0, $left: 0, $z-index: 900);
+  @include m-width(550px);
+  @include d-flex(column, normal, center);
+  transform: translateY(-50%);
+  border-radius: 20px;
+  padding: 30px 30px 60px;
+  background: var(--gray-secondary);
+  border: 1px solid var(--transparent-20);
+  box-shadow: var(--shadow-md);
+
+  &__close {
+    align-self: end;
+    margin-bottom: 30px;
+  }
+
+  &__content {
+    @include d-flex(column, normal, normal);
+  }
+
+  &__form {
+  @include d-flex(column, normal, normal);
+    margin-top: 20px;
+    width: 100%;
+
+    & .button--border-white {
+      @include d-flex(row, center, normal);
+      padding: 23px 30px;
+      gap: 15px;
+      width: 100%;
+    }
+  }
+
+  &__link {
+    @include d-flex(row, center, normal);
+	font-weight: var(--font-weight-medium);
+    transition: var(--transition-base);
+
+    &--green {
+      color: var(--primary-color);
+      margin-left: 10px;
+    }
+
+    &:hover {
+      color: var(--primary-color);
+    }
+  }
+}
